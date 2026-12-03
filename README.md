@@ -43,15 +43,19 @@ The project focuses on PLC-based automation, industrial process control, HMI dev
 
 ---
 
+
 ## Project Screenshots
 
 ### 1. HMI & Process Control
-![HMI Dashboard](images/hmi-dashboard.png)
+![HMI Dashboard](images/Screenshot%202026-12-02%20160924.png)
 
 ### 2. Factory I/O Simulation
-![Factory I/O](images/factory-io.png)
+![Factory I/O](images/Screenshot%202026-12-02%20161233.png)
 
 ### 3. Siemens TIA Portal – PLC Programming
-![TIA Portal](images/tia-portal-plc.png)
+![TIA Portal](images/Screenshot%202026-12-02%20161252.png)
+
+---
 
 *This repository documents the development, configuration, and simulation of an integrated industrial automation system.*
+
