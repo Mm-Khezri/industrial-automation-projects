@@ -56,6 +56,11 @@ The project focuses on PLC-based automation, industrial process control, HMI dev
 ![TIA Portal](images/Screenshot%202026-12-02%20161252.png)
 
 ---
+## Project Demonstration
+
+Watch or download the complete industrial automation project demonstration:
+
+[▶ Download Project Video](https://github.com/Mm-Khezri/industrial-automation-projects/releases/download/v1.0/Industrial.Automation.Process.Control.Project.mp4)
 
 *This repository documents the development, configuration, and simulation of an integrated industrial automation system.*
 
